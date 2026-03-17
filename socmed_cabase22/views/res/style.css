@@ -1,0 +1,206 @@
+body{
+    background-color: #0AACD3 ;
+    font-family: 'Calibri';
+    margin: 0;
+    min-height: 100vh;
+
+
+}
+.registration_form{
+    background-color: #00ced1;
+    width: 30%;
+    margin: 1em auto;
+    margin-top: 5%;
+    padding: 1.5em;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    backdrop-filter: blur(5px);
+}
+input{
+    width: 95%;
+    margin: .1em auto;
+    padding: .5em .2em;
+    border: .1em solid black;
+    border-radius: 5px;
+    outline-color: blue;
+}
+label{
+    color: black;
+    font-size: 1.25em;
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: auto;
+    font-weight: 500;
+}
+
+input[type='submit']{
+    width: 98.5%;
+    background-color: #008b8b;
+    color: #ffffff;
+    border:none;
+    padding: 1em 0em;
+    font-size: 1em;
+    margin-top: 1rem;
+}
+input[type='submit']:hover {
+    background-color: blue;
+}
+
+
+.navbar{
+    background-color: #014692;
+    margin: 0px;
+    box-shadow: 2px 2px 5px 0px;
+    width: 100%;
+    top: 0px;
+    padding: 18px;
+
+}
+
+.right-list{
+    text-align: right;
+    display: inline-block;
+    margin: 0px;
+}
+
+.right-list li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+}
+
+.right-list li:hover{
+    background-color: blue;
+    color: lightskyblue;
+}
+
+.left-list{
+    text-align: left;
+    display:inline-block;
+    margin: 0px;
+    width: 80%;
+}
+
+.left-list li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+
+}
+
+.left-list li:hover{
+    background: #48cae4;
+}
+.logo{
+    background-image: url('minions.png');
+    background-size: 2.5em;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0px;
+    height: 100%;
+    }
+a{
+    text-decoration: none;
+    color: black;
+
+}
+
+.login-title{
+    border-bottom: 2px solid black;
+    text-align: center;
+    padding-bottom: 5px;
+}
+.alert{
+    text-align: center;
+    color: red;
+    font-size: .8em;
+    font-weight: bold;
+}
+
+.container{
+    background-color: #00ffef;
+    width: 80%;
+    min-height: 40vh;
+    margin: auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+    box-shadow: 1px 1px 5px 0px #005500f3;
+}
+
+.banner{
+    background-image: url('sunset.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+   height: 20vh;
+   width: 100%;
+   color: beige;
+}
+.profile_pic{
+    background-image: url('minions.png');
+    position: relative;
+    z-index: 200;
+    width: 20vh;
+    height: 20vh;
+    background-color: #ffffff;
+    border-radius: 100px;
+    left: 10vh;
+    top: 5vh;
+    box-shadow: 1px 1px 5px 0px #005500f3;
+}
+
+
+.container h2{
+    margin: 0px 0px;
+    position: relative;
+    top: 15vh;
+    left: 32vh;
+    font-size: 2em; 
+}
+
+.post-container{
+    width: 75%;
+    margin: auto;
+    margin-top: 8vh;
+    padding: 5vh;
+}
+
+#post_area{
+    width: 100%;
+    resize: none;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 15px 15px;
+    height: 5em;
+}
+
+.post{
+    padding: 1em;
+    margin: .25em auto;
+    border: .01em solid;
+    border-color: #116622;
+    border-radius: 15px;
+    color: #116622;
+}
+
+.post-pic{
+    font-weight: bold;
+}
+
+.post-text{
+    padding-left:2em;
+    margin:.5em;
+}
+.timeline-container {
+    position: relative;
+    margin: 1em auto;
+    min-height: 40vh;
+    min-width: 50vh;
+    width: 60%;
+    background-color: #00ffef;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 2px #11666677;
+    padding: 2em
+}
